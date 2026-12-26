@@ -112,6 +112,7 @@ h2 > span { color: #92948a; }
 .retail-chart i:nth-child(7) { height: 70%; }
 .project-info { align-self: center; padding: 22px 10px 22px 0; }
 .project-type { display: flex; flex-direction: column; gap: 5px; margin-bottom: 14px; color: var(--ink); font: 500 29px/1.05 var(--display); letter-spacing: -.055em; }
+.project-type-featured { display: block; }
 .project-period { color: #74766c; font: 9px var(--mono); letter-spacing: .075em; }
 .project-info h3 { margin-bottom: 13px; font: 500 18px/1.35 var(--mono); letter-spacing: -.045em; }
 .project-info > p { max-width: 440px; margin-bottom: 21px; font-size: 11px; line-height: 1.7; color: #64665c; }
