@@ -55,7 +55,8 @@ h1 { margin-bottom: 32px; font: 500 clamp(62px, 7.35vw, 105px)/.94 var(--display
 .label-api { top: 27%; left: 10%; transform: rotate(-8deg); }
 .label-product { top: 25%; right: 11%; transform: rotate(7deg); }
 .label-people { bottom: 23%; left: 17%; transform: rotate(5deg); }
-.label-stack { right: 9%; bottom: 12%; transform: rotate(5deg); }
+.label-backend { left: 9%; bottom: 12%; transform: rotate(-5deg); }
+.label-frontend { right: 9%; bottom: 12%; transform: rotate(5deg); }
 .art-coordinate { position: absolute; top: 28px; right: 26px; line-height: 1.7; text-align: right; color: #6c7065; font-size: 8px; }
 .art-index { position: absolute; right: 25px; bottom: 23px; color: #6c7065; font-size: 8px; }
 .hero-meta { grid-column: 1 / -1; display: flex; justify-content: space-between; padding: 22px 0 19px; border-top: 1px solid var(--line); color: #66685f; font-size: 9px; }
@@ -226,7 +227,8 @@ h2 > span { color: #92948a; }
   .label-api { left: 6%; }
   .label-product { right: 6%; }
   .label-people { left: 10%; }
-  .label-stack { right: 5%; bottom: 12%; }
+  .label-backend { left: 5%; bottom: 12%; }
+  .label-frontend { right: 5%; bottom: 12%; }
   .hero-meta { gap: 16px; font-size: 7px; line-height: 1.6; }
   .hero-meta span:last-child { text-align: right; }
   .section-space { padding-block: 84px; }
